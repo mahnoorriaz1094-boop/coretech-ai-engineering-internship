@@ -71,3 +71,12 @@ A chatbot is a software application that interacts with users through text or vo
 * Better decision making
 * Increased productivity
 * Development of innovative products
+
+## Screenshots
+ #colab 
+<img width="613" height="440" alt="colab" src="https://github.com/user-attachments/assets/8fd68561-0e02-4a9f-8edc-890adad9c2b8" />
+ #GitHub
+ <img width="942" height="443" alt="GitHub" src="https://github.com/user-attachments/assets/b7a7b7d6-6b19-4ebe-bd08-38324002135e" />
+ #repository
+ <img width="953" height="446" alt="repository" src="https://github.com/user-attachments/assets/c2b59a90-d398-44c7-b8e7-1ce14bd71b43" />
+
